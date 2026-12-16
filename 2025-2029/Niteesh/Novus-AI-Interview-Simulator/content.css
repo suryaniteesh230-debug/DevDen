@@ -1,0 +1,34 @@
+.html5-video-player.vz-zoomed { overflow: hidden !important; }
+.html5-video-player.vz-zoomed video { cursor: grab !important; }
+.html5-video-player.vz-dragging video { cursor: grabbing !important; }
+
+.vz-bar {
+  position: absolute;
+  top: 64px;
+  left: 12px;
+  z-index: 60;
+  display: flex;
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s;
+}
+.html5-video-player:hover:not(.ytp-autohide) .vz-bar,
+.vz-bar:focus-within {
+  opacity: 1;
+  pointer-events: auto;
+}
+.vz-bar button {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 8px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font: 500 14px/36px Roboto, Arial, sans-serif;
+  cursor: pointer;
+}
+.vz-bar button:hover { background: rgba(255, 255, 255, 0.2); }
+.vz-bar .vz-level { min-width: 56px; }
